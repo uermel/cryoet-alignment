@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/uermel/cryoet-alignment/compare/cryoet-alignment-v0.3.0...cryoet-alignment-v0.3.1) (2026-12-01)
+
+
+### 🐞 Bug Fixes
+
+* accept non-ascending SEC columns and legacy dark frames in AreTomo .aln files ([#26](https://github.com/uermel/cryoet-alignment/issues/26)) ([9424ba5](https://github.com/uermel/cryoet-alignment/commit/9424ba59430ce6dbbedf3fa2343bed6268e71604))
+
 ## [0.3.0](https://github.com/uermel/cryoet-alignment/compare/cryoet-alignment-v0.2.0...cryoet-alignment-v0.3.0) (2026-11-03)
 
 
